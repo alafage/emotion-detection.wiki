@@ -7,4 +7,5 @@ electroencephalogram data. The project is coded in python 3.7 using PyTorch.
 
 ## Summary
 
+* Dataset used
 * Release notes
