@@ -6,5 +6,5 @@ The main objective of this project is to provide an useful tool for emotion reco
 
 ## Summary
 
-* Dataset used
+* [Database used](https://github.com/Aydens01/emotion-prediction/wiki/Database)
 * Release notes
