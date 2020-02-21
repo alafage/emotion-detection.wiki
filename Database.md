@@ -5,7 +5,7 @@ The database used in this project is an open source dataset provided by this [pr
 ## Nature
 
 This database has 13686 face pictures (the most of them in grayscale) annotated with one of the following emotions: 
-* normal
+* neutral
 * happiness
 * surprise
 * sadness
