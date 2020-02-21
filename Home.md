@@ -1,4 +1,4 @@
-Welcome to the emotion-prediction wiki!
+Welcome to the emotion-detection wiki!
 
 ## Description
 
